@@ -1,0 +1,12 @@
+# 临时 / 测试产物
+_*
+*.tmp
+*.log
+
+# 运行时数据（实际在 %LOCALAPPDATA%\RelayTally，双保险）
+dialogs.jsonl
+usage.jsonl
+
+# 便携版 node（在 %LOCALAPPDATA%\RelayTally\tools，双保险）
+tools/
+node/
