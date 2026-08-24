@@ -10,3 +10,12 @@ usage.jsonl
 # 便携版 node（在 %LOCALAPPDATA%\RelayTally\tools，双保险）
 tools/
 node/
+
+# npm 依赖(--clash 功能的 undici)
+node_modules/
+
+# 可视化工具
+tree/
+
+# 备份文件
+*.bak-*

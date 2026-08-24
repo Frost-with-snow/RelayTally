@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RelayTally</title>
+<script>if(location.protocol==='file:'){location.href='http://127.0.0.1:22123/';}</script>
+<style>
+{{REPORT_CSS}}
+</style>
+<style>
+{{APP_CSS}}
+</style>
+</head>
+<body>
+<div class="nav"><div class="nt">RelayTally</div><div class="ntabs"><button class="tb on" data-tab="u">使用统计</button><button class="tb" data-tab="l">实时日志 <span id="nlog" class="bd" style="display:none;margin-left:4px">0</span></button><button class="tb" data-tab="c">配置</button></div><div class="sp"></div></div>
+<div id="tu" class="tc on">
+{{REPORT_BODY}}
+</div>
+{{APP_PANELS}}
+<script>
+{{CHART_JS}}
+</script>
+<script>
+{{REPORT_LOGIC}}
+</script>
+<script>
+{{APP_JS}}
+</script>
+</body>
+</html>
